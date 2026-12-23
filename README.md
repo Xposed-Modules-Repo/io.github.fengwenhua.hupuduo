@@ -34,12 +34,13 @@
 
 ## 版本发布说明
 
-**最新更新 · 0.1.111 · 2026-12-23（北京时间）**
+**最新更新 · 0.1.112 · 2026-12-23（北京时间）**
 
-- 改善首次切换专区、深聊和我的时的导航响应，减少原生页面初始化导致的动画等待。
-- 保留放大玻璃透镜、暖切换和跟手拖选，改善快速选择的实际落点。
+- 补全「关于 → 本作者的其他 Duo 模块」，可查看小红书、酷安、微博、虎扑和小黑盒的介绍并打开各自公开仓库。
+- 当前产品单独标记，避免重复条目。
+- 补齐 LSPosed 模块仓库的公开简介，满足模块搜索收录要求。
 
-[下载 0.1.111 正式版 APK](https://github.com/Xposed-Modules-Repo/io.github.fengwenhua.hupuduo/releases/tag/112-0.1.111)
+[下载 0.1.112 正式版 APK](https://github.com/Xposed-Modules-Repo/io.github.fengwenhua.hupuduo/releases/tag/113-0.1.112)
 
 [查看完整版本更新记录](CHANGELOG.md)
 
