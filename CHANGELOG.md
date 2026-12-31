@@ -1,5 +1,18 @@
 # 虎扑 Duo 更新记录
 
+## 0.1.185
+
+2027-01-01 · 公开正式发行
+
+- 新增虎扑 8.2.80.12212（12354）适配。
+- 从热榜切到视频时，右栏平滑过渡。改善视频加载、评论输入和窄分栏内的重播操作。
+- 优化专区和个人页滚动时的顶边、赛程及比赛详情布局，修复相册切屏后焦点和画幅异常。
+- 外屏正竖和倒竖默认使用右侧导航。需要底栏时，可在「常规」关闭「外屏竖屏右侧栏」。
+- 按住导航项即可预览，松手再切页。改善慢拖和跨多个标签点按时的停顿。
+- 新增默认开启的「弱化背景对比」，并在关于页加入微信 Duo。
+
+[下载 0.1.185 正式版 APK](https://github.com/Xposed-Modules-Repo/io.github.fengwenhua.hupuduo/releases/download/186-0.1.185/HupuDuo-0.1.185.apk) · [SHA-256 校验文件](https://github.com/Xposed-Modules-Repo/io.github.fengwenhua.hupuduo/releases/download/186-0.1.185/SHA256SUMS)
+
 ## 0.1.112
 
 2026-12-23 · 公开正式发行
